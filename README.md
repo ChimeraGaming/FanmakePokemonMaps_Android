@@ -83,7 +83,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | Pokémon Re:Union | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | | N/A | N/A |
+| Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | N/A | N/A |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

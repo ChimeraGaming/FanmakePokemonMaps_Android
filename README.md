@@ -43,7 +43,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Conquer the Gauntlet | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
@@ -67,7 +67,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | N/A | N/A |
-| **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Myth | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Nova | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

@@ -91,7 +91,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | N/A |
 | Pokémon World Frontier | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |

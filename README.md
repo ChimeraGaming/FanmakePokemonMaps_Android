@@ -35,7 +35,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 
 | Game | Maps | All Sprites | BattleDex | Shiny Starter | Wild Instincts | Widescreen | FOV Zoom | JoiPlay | Kirin |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **A Farfetch'd Story** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
+| **A Farfetch'd Story** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | **A Farfetch'd Story 2** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
 | **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | N/A | N/A |
 | Pokémon Africanvs | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
@@ -54,7 +54,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Edge Rising** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | | | ✓ | ✓ |
+| **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Hero Legacy | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

@@ -87,7 +87,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Syvin** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Syvin** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

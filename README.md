@@ -42,7 +42,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Aipom's Great Pirate Adventure** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

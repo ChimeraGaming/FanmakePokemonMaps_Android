@@ -66,7 +66,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Keishou** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | N/A | N/A |
-| **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | | | N/A | N/A |
+| **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Myth | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
@@ -74,12 +74,12 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Ópalo | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Orre** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | PokéMortals | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Project Vanguard | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pumpkaboo's Party** | ✓ | ✓ | N/A | N/A | N/A | | | ✓ | ✓ |
 | **Pokémon Realidea System** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Reclamation** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Reclamation** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | Pokémon Re:Union | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
@@ -88,7 +88,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

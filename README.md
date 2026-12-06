@@ -51,7 +51,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Dark Knight** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Decay | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Deserted** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Pokémon Edge Rising** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Edge Rising** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | ✓ | ✓ |

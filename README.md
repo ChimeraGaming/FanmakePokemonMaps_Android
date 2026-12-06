@@ -37,7 +37,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **A Farfetch'd Story** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
 | **A Farfetch'd Story 2** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
-| **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | ✓ | ✓ | N/A | ✓ | | | N/A | N/A |
+| **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | N/A | N/A |
 | Pokémon Africanvs | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Aipom's Great Pirate Adventure** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
@@ -62,10 +62,10 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Infinite Fusion | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Infinity** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Insurgence | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
+| Pokémon Insurgence | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Keishou** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | | | N/A | N/A |
+| **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | | | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

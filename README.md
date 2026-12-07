@@ -56,8 +56,8 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Hero Legacy | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Hero Legacy | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Infinite Fusion | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

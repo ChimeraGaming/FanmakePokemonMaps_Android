@@ -93,7 +93,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | N/A |
+| Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | N/A |
 | Pokémon World Frontier | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Pokémon Xenoverse** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Z | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |

@@ -89,8 +89,8 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | N/A |

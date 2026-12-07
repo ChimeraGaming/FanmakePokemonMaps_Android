@@ -64,25 +64,25 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Infinity** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Insurgence | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Keishou** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
+| **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Myth | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Nova | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Ópalo | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Orre** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Myth | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Nova | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Ópalo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Orre** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| PokéMortals | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Project Vanguard | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pumpkaboo's Party** | ✓ | ✓ | N/A | N/A | N/A | | | ✓ | ✓ |
-| **Pokémon Realidea System** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| PokéMortals | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Project Vanguard | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pumpkaboo's Party** | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Realidea System** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| Pokémon Rejuvenation | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| Pokémon Re:Union | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
+| Pokémon Rejuvenation | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Re:Union | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | N/A | N/A |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

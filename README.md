@@ -55,7 +55,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | ✓ | ✓ |
-| Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Hero Legacy | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |

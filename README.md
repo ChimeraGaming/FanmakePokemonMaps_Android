@@ -45,15 +45,15 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Conquer the Gauntlet | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Dark Knight** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| Pokémon Decay | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon Deserted** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
+| **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Conquer the Gauntlet | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Dark Knight** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Decay | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Deserted** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Edge Rising** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

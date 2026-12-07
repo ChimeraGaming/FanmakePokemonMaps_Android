@@ -38,13 +38,13 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **A Farfetch'd Story** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | **A Farfetch'd Story 2** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | N/A | N/A |
-| Pokémon Africanvs | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Aipom's Great Pirate Adventure** | ✓ | ✓ | ✓ | N/A | N/A | | | ✓ | ✓ |
-| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
-| **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| Pokémon Africanvs | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Aipom's Great Pirate Adventure** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
-| **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
+| **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
 | Pokémon Conquer the Gauntlet | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
 | **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |

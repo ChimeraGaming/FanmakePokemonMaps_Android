@@ -94,8 +94,8 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | N/A |
-| Pokémon World Frontier | ✓ | ✓ | ✓ | N/A | ✓ | | | ✓ | ✓ |
-| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ | ✓ |
+| Pokémon World Frontier | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | ✓ | ✓ |
+| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 | Pokémon Z | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | ✓ | ✓ |
 
 <sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert and Lethalmon launch through Fanmake's built-in player.

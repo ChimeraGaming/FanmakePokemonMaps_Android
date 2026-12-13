@@ -36,7 +36,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 
 | Game | Dex | Shiny | WI | Wide | FOV | Items | Legend | JoiPlay | Kirin |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **A Farfetch'd Story** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **A Farfetch'd Story** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **A Farfetch'd Story 2** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
@@ -51,9 +51,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Dark Knight** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Decay | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Deserted** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Deserted** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Edge Rising** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Fable** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Fable** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Forecast** | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
@@ -68,16 +68,16 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Kronos** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Kyogre's Day Out**<sup>1</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
-| **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Myth | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Nova | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Nova | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Ópalo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Orre** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | PokéMortals | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Project Vanguard | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Project Vanguard | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pumpkaboo's Party** | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Realidea System** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
@@ -88,7 +88,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
@@ -146,6 +146,43 @@ Choose between regular and shiny Pokémon during supported starter selections an
 - **No Shiny:** Keep the generated Pokémon unchanged
 - **Make Shiny:** Make the displayed Pokémon shiny
 - **Settings:** Enabled by default, configurable through the map's Tap Menu
+
+---
+
+### Widescreen Mode (v8.1)
+
+Fills the screen by drawing more of the game world without stretching. Toggle **Widescreen Mode** in hub Settings or a game's Tap Menu.
+
+---
+
+### FOV Zoom (v8.1)
+
+- Press **L3 (left stick click)** to open zoom controls, from **100% to 50%**.
+- Keep your selected zoom while moving and talking.
+- Supported cutscenes and badge animations use 100% view, then restore your zoom.
+- Game menus keep their normal size.
+
+---
+
+### In-Game Items (v8.2)
+
+Shows stars over hidden pickups in the game while keeping their markers on the live map. Stars disappear when the pickup is claimed.
+
+Toggle this per game under **Tap Menu > Live Map Details > Show In-Game**.
+
+---
+
+### Legendary Detection (v8.2)
+
+Shows how many connected maps away a nearby legendary encounter is, counting down as you approach. Set the detection range from **1 to 15 maps**.
+
+Detection follows the game's current encounter and progress data.
+
+---
+
+### JoiPlay
+
+Launch supported games through JoiPlay with game-specific controller presets. Set your default player in Settings, or override it under **Additional Options > Game Player** for an individual game.
 
 ---
 

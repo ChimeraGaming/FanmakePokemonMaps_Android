@@ -1,4 +1,3 @@
-
 > ⚠️ Back up your saves before installing or repairing a map.
 
 ## Pixel Navigator
@@ -19,10 +18,10 @@ Fanmake Pokémon Maps is an Android live-map and battle companion for Pokémon f
 
 The interface supports dual-screen handhelds such as the AYN Thor and compatible Android phones, tablets, and handhelds.
 
-<img width="815" height="454" alt="image" src="https://github.com/user-attachments/assets/74fca536-25cf-42a2-83f1-897757bba42d" />
-<img width="803" height="850" alt="image" src="https://github.com/user-attachments/assets/c6c39a47-ea02-448a-b556-e25627275bc1" />
-
-
+<p align="center">
+  <img width="49%" alt="Game Library" src="https://github.com/user-attachments/assets/74fca536-25cf-42a2-83f1-897757bba42d" />
+  <img width="49%" alt="Live Map" src="https://github.com/user-attachments/assets/c6c39a47-ea02-448a-b556-e25627275bc1" />
+</p>
 
 ---
 
@@ -33,70 +32,72 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 7.x - 26 Games  
 6.x - 16 Games
 
-| Game | Maps | All Sprites | BattleDex | Shiny Starter | Wild Instincts | Widescreen | FOV Zoom | In-Game Items | Legendary Detection | JoiPlay | Kirin |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **A Farfetch'd Story** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **A Farfetch'd Story 2** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| Pokémon Africanvs | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Aipom's Great Pirate Adventure** | ✓ | ✓ | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
-| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Añil/Indigo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Bushido** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Capsule Quest** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Conquer the Gauntlet | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Dark Knight** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Decay | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Deserted** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Edge Rising** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Fable** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Fire Ash | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Forecast** | ✓ | ✓ | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon GS Vitro | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Hero Legacy | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Infinite Fusion | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Infinity** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Insurgence | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Keishou** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Kronos** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Kyogre's Day Out**<sup>1</sup> | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
-| **Littleroot Researchers** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Mineral** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Myth | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Nova | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Ópalo | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Orre** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| PokéMortals | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Project Vanguard | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pumpkaboo's Party** | ✓ | ✓ | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
-| **Pokémon Realidea System** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Reclamation** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Rejuvenation | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Re:Union | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| Pokémon Solar Eclipse | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Sunday** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Syvin** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Pokémon: The Rising Sun** | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Tower of Ashes** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Unchosen | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
-| Pokémon World Frontier | ✓ | ✓ | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Z | ✓ | ✓ | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+**Legend:** Dex = BattleDex · Shiny = Shiny Starter · WI = Wild Instincts · Wide = Widescreen · FOV = FOV Zoom · Items = In-Game Items · Legend = Legendary Detection.
+
+| Game | Dex | Shiny | WI | Wide | FOV | Items | Legend | JoiPlay | Kirin |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **A Farfetch'd Story** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **A Farfetch'd Story 2** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
+| Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Aipom's Great Pirate Adventure** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Capsule Quest** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Conquer the Gauntlet | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Dark Knight** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Decay | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Deserted** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Edge Rising** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Fable** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Fire Ash | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Forecast** | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon GS Vitro | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Hero Legacy | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Infinite Fusion | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Infinity** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Insurgence | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Keishou** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Kronos** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Kyogre's Day Out**<sup>1</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
+| **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
+| **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Mineral** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Myth | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Nova | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Ópalo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Orre** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| PokéMortals | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Project Vanguard | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pumpkaboo's Party** | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| **Pokémon Realidea System** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Rejuvenation | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Re:Union | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
+| Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Tower of Ashes** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Unchosen | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
+| Pokémon World Frontier | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Z | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 
 <sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert and Lethalmon launch through Fanmake's built-in player.
 

@@ -58,13 +58,13 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Forecast** | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon GS Vitro | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Hero Legacy | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Infinite Fusion | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Infinity** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Insurgence | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Keishou** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Hero Legacy | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Infinite Fusion | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Pokémon Infinity** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Insurgence | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Pokémon Keishou** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Kronos** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Kyogre's Day Out**<sup>1</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |

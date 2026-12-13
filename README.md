@@ -166,7 +166,7 @@ Fills the screen by drawing more of the game world without stretching. Toggle **
 
 ### In-Game Items (v8.2)
 
-Shows stars over hidden pickups in the game while keeping their markers on the live map. Stars disappear when the pickup is claimed.
+Shows stars over hidden pickups in the game. Stars disappear when the pickup is claimed.
 
 Toggle this per game under **Tap Menu > Live Map Details > Show In-Game**.
 

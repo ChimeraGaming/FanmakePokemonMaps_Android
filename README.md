@@ -37,7 +37,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Game | Dex | Shiny | WI | Wide | FOV | Items | Legend | JoiPlay | Kirin |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **A Farfetch'd Story** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **A Farfetch'd Story 2** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **A Farfetch'd Story 2** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Aipom's Great Pirate Adventure** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
@@ -83,21 +83,21 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Re:Union | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Re:Union | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Tower of Ashes** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Unchosen | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
 | Pokémon World Frontier | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
-| Pokémon Z | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Z | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 
 <sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert and Lethalmon launch through Fanmake's built-in player.
 

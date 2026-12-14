@@ -26,9 +26,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Supported Games - 62 Games | 36 New in v8.0!</h2></summary>
+<summary><h2>Supported Games - 63 Games | 36 New in v8.0!</h2></summary>
 
-8.x - 62 Games  
+8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
 
@@ -36,18 +36,18 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 
 | Game | Dex | Shiny | WI | Wide | FOV | Items | Legend | JoiPlay | Kirin |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **A Farfetch'd Story** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **A Farfetch'd Story 2** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
+| **A Farfetch'd Story**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **A Farfetch'd Story 2**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Pokémon: A Star in the Desert**<sup>1,2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Aipom's Great Pirate Adventure** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| **Aipom's Great Pirate Adventure**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Capsule Quest** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Capsule Quest**<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Conquer the Gauntlet | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| Pokémon Conquer the Gauntlet<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Dark Knight** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Decay | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -66,7 +66,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Insurgence | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Keishou** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Kronos** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Kyogre's Day Out**<sup>1</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
+| **Kyogre's Day Out**<sup>1,2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -75,10 +75,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Old World Dawn** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Ópalo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Orre** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Pokémon - Paradise's Illusion** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| **Pokémon - Paradise's Illusion**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | PokéMortals | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| PokéPath TD (8.3)<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | Pokémon Project Vanguard | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
-| **Pumpkaboo's Party** | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| **Pumpkaboo's Party**<sup>2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Realidea System** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -92,14 +93,16 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Tower of Ashes** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
+| **Tower of Ashes**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Unchosen | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
-| Pokémon World Frontier | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
+| Pokémon Unchosen<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
+| Pokémon World Frontier<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Z | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 
-<sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert and Lethalmon launch through Fanmake's built-in player.
+<sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert, Lethalmon and PokéPath TD launch through Fanmake's built-in player.
+
+<sup>2</sup> Unique gameplay
 
 </details>
 

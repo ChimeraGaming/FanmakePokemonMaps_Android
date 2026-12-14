@@ -41,7 +41,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon: A Star in the Desert**<sup>1</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Aipom's Great Pirate Adventure** | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
-| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |

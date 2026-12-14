@@ -40,6 +40,7 @@
 | Pokémon Orre | [Windows Download](https://drive.google.com/file/d/1cs-xUZqPWaxks7Ry20W_HXRZcB45_4NY/view) | v2.1.2 |
 | Pokémon - Paradise's Illusion | [Windows Download](https://www.mediafire.com/file/l73ws83tu5qiefy/Pokemon_-_Paradise%2527s_Illusion_v1.0.6.rar/file) | v1.0.6 |
 | PokéMortals | [English](https://www.mediafire.com/file/r8az51ytk5u29gg/Pokemortals_v77_Release.zip/file) | v77 (1.1.77) |
+| PokéPath TD | [Creator page](https://khydra98.itch.io/pokepath) | |
 | Pokémon Project Vanguard | [Windows Download](https://mega.nz/file/99pTWQRS#bKELLXzm_0f4gbJSmLh5Oeqkn9oRUsuljX4o1A2FBns) | v4.0.14 |
 | Pumpkaboo's Party | [Windows Download](https://www.mediafire.com/file/jjol198qoycvq6z/Pumpkaboo%2527s_Party_v1.0.3.zip/file) | v1.0.3 |
 | Pokémon Realidea System | [Download](https://mega.nz/file/A4MEwKIb#lyK3r1C49HfNmQuDwaGRJ6OrALOM9rHc84IZpqf-Rt4) | v4.1 |

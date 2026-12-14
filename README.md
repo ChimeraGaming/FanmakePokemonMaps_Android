@@ -45,7 +45,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Capsule Quest** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Capsule Quest** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Conquer the Gauntlet | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -86,11 +86,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Re:Union | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
 | Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 |  | ✓ | ✓ |
+| **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Tower of Ashes** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

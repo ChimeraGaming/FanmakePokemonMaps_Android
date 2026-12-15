@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 75 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 76 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 12 Games  
+9.x - 13 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -137,8 +137,8 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Stardust Princess<sup>2</sup> | 9.0 | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Taiseiyo | 9.0 |  | 9.0 | 9.0 | 9.0 |  |  | 9.0 | 9.0 |
-| Pokémon Tectonic |  |  |  |  |  |  |  |  |  |
+| Pokémon Taiseiyo | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Tectonic | 9.0 | 9.0 |  |  |  |  |  |  |  |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon This Gym of Mine<sup>2</sup> |  |  |  |  |  |  | N/A |  |  |

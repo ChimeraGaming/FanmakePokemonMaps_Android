@@ -134,7 +134,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Soulstones | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Spork | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
-| Pokémon Stardust Princess |  |  | N/A |  |  |  |  |  |  |
+| Pokémon Stardust Princess | 9.0 | 9.0 | N/A |  |  |  |  |  |  |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Taiseiyo |  |  |  |  |  |  |  |  |  |

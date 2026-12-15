@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 64 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 69 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 1 Game  
+9.x - 6 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -120,18 +120,18 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Reminiscencia |  |  |  |  |  |  |  |  |  |
+| **Pokémon Reminiscencia**<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 | 9.0 |
 | Pokémon Re:Union | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Reverie |  |  |  |  |  |  |  |  |  |
-| Pokémon Rose Gold |  |  |  |  |  |  |  |  |  |
+| Pokémon Reverie | 9.0 | N/A | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 | 9.0 |
+| Pokémon Rose Gold | 9.0 | N/A | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 | 9.0 |
 | Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| Pokémon Sacred Trillium |  |  |  |  |  |  |  |  |  |
-| Pokémon Sage |  |  |  |  |  |  |  |  |  |
-| Pokémon: Salt & Shadow |  |  |  |  |  |  |  |  |  |
-| Pokémon Scarlet (Squggs fangame) |  |  |  |  |  |  |  |  |  |
-| Pokémon Shattered Light |  |  |  |  |  |  |  |  |  |
+| Pokémon Sacred Trillium | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Sage | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
+| Pokémon: Salt & Shadow |  |  |  |  |  | 9.0 |  |  |  |
+| Pokémon Scarlet (Squggs fangame) |  |  |  |  |  | 9.0 |  |  |  |
+| Pokémon Shattered Light |  |  |  |  |  | 9.0 |  |  |  |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Soulstones |  |  |  |  |  |  |  |  |  |
+| Pokémon Soulstones |  |  |  |  |  | 9.0 |  |  |  |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Spork |  |  |  |  |  |  |  |  |  |
 | Pokémon Stardust Princess |  |  |  |  |  |  |  |  |  |

@@ -45,6 +45,7 @@
 | Pumpkaboo's Party | [Windows Download](https://www.mediafire.com/file/jjol198qoycvq6z/Pumpkaboo%2527s_Party_v1.0.3.zip/file) | v1.0.3 |
 | Pokémon Realidea System | [Download](https://mega.nz/file/A4MEwKIb#lyK3r1C49HfNmQuDwaGRJ6OrALOM9rHc84IZpqf-Rt4) | v4.1 |
 | Pokémon Reclamation | [Windows Download](https://drive.proton.me/urls/G1D6KG96XG#aeuhajZyxvM0) | v1.0.0 |
+| Pokémon Reborn | [JoiPlay Download](https://www.rebornevo.com/downloads/rebornremote/Reborn_19.5/Reborn-19.5.0-joiplay.jgp) | v19.5.0 |
 | Pokémon Rejuvenation | [JoiPlay Download](https://pkmnfan.games/rejuv-joiplay-mega)<br>[Kirin Download](https://pkmnfan.games/rejuv-kirin-mega) | v14.0 / v14.0.28 |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | [English](https://www.rebornevo.com/rejuvdown/) | Version -1 |
 | Pokémon Re:Union | [Download](https://mega.nz/folder/GFphEZhC#M3beSqdU3In_IPgZjegsAg) | v3.8.0 |

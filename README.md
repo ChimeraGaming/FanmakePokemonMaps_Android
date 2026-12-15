@@ -137,7 +137,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Stardust Princess<sup>2</sup> | 9.0 | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Sunday** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Syvin** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Taiseiyo |  |  |  |  |  |  |  |  |  |
+| Pokémon Taiseiyo | 9.0 |  | 9.0 | 9.0 | 9.0 |  |  | 9.0 | 9.0 |
 | Pokémon Tectonic |  |  |  |  |  |  |  |  |  |
 | **Pokémon Tempered Expectations** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: The Rising Sun** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -145,6 +145,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Titan |  |  |  |  |  |  |  |  |  |
 | Pokémon Unbreakable Ties | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Unchosen<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | N/A |
+| Pokémon Untamed |  |  |  |  |  |  | N/A |  |  |
 | Pokémon Uranium |  |  |  |  |  |  |  |  |  |
 | Pokémon World Frontier<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -152,7 +153,6 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Zeta / Omicron |  |  |  |  |  |  |  |  |  |
 | PokéMortals | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | PokéPath TD v1.8.2<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
-| Project Untamed / Pokémon Untamed |  |  |  |  |  |  |  |  |  |
 | **Pumpkaboo's Party**<sup>2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | The Looker<sup>2</sup> |  |  |  |  |  |  |  |  |  |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

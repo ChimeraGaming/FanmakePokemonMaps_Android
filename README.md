@@ -28,8 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 63 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 64 Supported | v9.0: New Horizons</h2></summary>
 
+9.x - 1 Game  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -115,7 +116,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Phoenix Rising |  |  |  |  |  |  |  |  |  |
 | Pokémon Project Vanguard | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Realidea System** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Reborn |  |  |  |  |  |  |  |  |  |
+| Pokémon Reborn | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Reclamation** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 69 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 73 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 6 Games  
+9.x - 10 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -127,11 +127,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Sacred Phoenix<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Sacred Trillium | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Sage | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
-| Pokémon: Salt & Shadow |  |  |  |  |  | 9.0 |  |  |  |
-| Pokémon Scarlet (Squggs fangame) |  |  |  |  |  | 9.0 |  |  |  |
-| Pokémon Shattered Light |  |  |  |  |  | 9.0 |  |  |  |
+| Pokémon: Salt & Shadow | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Scarlet (Squggs fangame) | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Shattered Light | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Solar Eclipse | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Soulstones |  |  |  |  |  | 9.0 |  |  |  |
+| Pokémon Soulstones | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Soulstones 2: Time Wardens | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Spork |  |  |  |  |  |  |  |  |  |
 | Pokémon Stardust Princess |  |  |  |  |  |  |  |  |  |

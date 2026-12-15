@@ -91,6 +91,10 @@
 
 </details>
 
+## v9.0: New Horizons
+
+- Expand the supported lineup past 100 games.
+
 <details>
 <summary><strong>Future</strong></summary>
 

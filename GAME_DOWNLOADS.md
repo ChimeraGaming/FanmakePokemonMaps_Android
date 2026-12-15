@@ -48,6 +48,7 @@
 | Pokémon Reborn | [JoiPlay Download](https://www.rebornevo.com/downloads/rebornremote/Reborn_19.5/Reborn-19.5.0-joiplay.jgp) | v19.5.0 |
 | Pokémon Rejuvenation | [JoiPlay Download](https://pkmnfan.games/rejuv-joiplay-mega)<br>[Kirin Download](https://pkmnfan.games/rejuv-kirin-mega) | v14.0 / v14.0.28 |
 | Pokémon Rejuvenation Pt.2 - Where Love Lies | [English](https://www.rebornevo.com/rejuvdown/) | Version -1 |
+| Pokémon Reminiscencia | [Download](https://mega.nz/file/18knUYiZ#qQZId5qZiWHoQOQp5bQVPYGe6F4ymLaQoRxj2qbpdUQ) | v2.3 with DLC1 |
 | Pokémon Re:Union | [Download](https://mega.nz/folder/GFphEZhC#M3beSqdU3In_IPgZjegsAg) | v3.8.0 |
 | Pokémon Sacred Phoenix | [Download](https://www.sacredphoenix.fr/res/Telechargements/Fan-game/Sacred_Phoenix.7z) | |
 | Pokémon Solar Eclipse | [English](https://eeveeexpo.com/threads/9048/) | v1.11.0 |

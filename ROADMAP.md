@@ -61,16 +61,6 @@
 [ROM support has moved to Pixel Navigator.](https://github.com/ChimeraGaming/PixelNavigator)
 
 <details>
-<summary><strong><s>7.0 - Fanmakes and ROMs</s></strong></summary>
-
-- ROM support is being moved to the dedicated Pixel Navigator app.
-- Pixel Navigator will organize configured ROM games by system.
-- Nintendo Switch is its first supported system.
-- Emulator detection, game launching, game cards, settings, repair, folder selection, and removal will be handled there.
-
-</details>
-
-<details>
 <summary><strong>7.0 - The 33%</strong></summary>
 
 - Added live maps for eight fangames, bringing the supported lineup to 24.

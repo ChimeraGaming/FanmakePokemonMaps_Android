@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 81 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 83 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 18 Games  
+9.x - 20 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -150,11 +150,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon World Frontier<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Pokémon Xenoverse** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Z | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Zeta / Omicron |  |  |  |  |  |  |  |  |  |
+| Pokémon Zeta / Omicron | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | PokéMortals | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | PokéPath TD v1.8.2<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | **Pumpkaboo's Party**<sup>2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
-| The Looker<sup>2</sup> |  |  |  |  |  |  |  |  |  |
+| The Looker<sup>2</sup> | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Touhou Puppet Play: The Adventures of Ayaka** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Tower of Ashes**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 

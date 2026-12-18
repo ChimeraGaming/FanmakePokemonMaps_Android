@@ -16,6 +16,7 @@
 | Pokémon Conquer the Gauntlet | [English](https://drive.google.com/drive/folders/1IEu6T32xPCGMOb1V1_w__hH6dMaM4A1o) | v1.0.6 |
 | Pokémon Dark Horizon | [Windows Download](https://www.mediafire.com/file/txtsdxm4kz6oidf/Pokemon_Dark_Horizon.zip/file) | v1.0.18 |
 | Pokémon Dark Knight | [Windows Download](https://drive.google.com/file/d/1JVlqh6fUq97pIkHZIVqI_yu-NXFRYdgR/view) | v1.5 |
+| Delicia's Delicious Dreamland | [Windows Download](https://www.mediafire.com/file/mzo6e6mh57ea7vb/Delicias_Delicious_Dreamland.zip/file) | Unversioned |
 | Pokémon Decay | [English](https://www.mediafire.com/file/0dclcbpmhwu56i1/Pok%C3%A9mon+Decay+1.2.3.rar/file) | v1.2.3 |
 | Pokémon Deserted | [Windows Download](https://mega.nz/file/pooB1boK#5M8PxDDtNTFZ1ELeB4YZbRtlvD4XCu1mpjbRRSDWtkA) | v1.4 |
 | Pokémon Fire Ash | [Download](https://mega.nz/file/F2QV2aSR#lRU_hYarsqe5ehE7YpkkNV3oSJAVzOPNAxsDzmVy00A) | v3.7.1 |

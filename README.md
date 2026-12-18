@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 83 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 86 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 20 Games  
+9.x - 23 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -43,14 +43,14 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **A Farfetch'd Story 2**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Aipom's Great Pirate Adventure**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Capsule Quest**<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Delicia's Delicious Dreamland |  |  |  |  |  |  |  |  |  |
+| Delicia's Delicious Dreamland<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Kyogre's Day Out**<sup>1,2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon: A Star in the Desert**<sup>1,2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| Pokémon Aether and Chaos |  |  |  |  |  |  |  |  |  |
+| Pokémon Aether and Chaos | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Alchemist |  |  |  |  |  |  |  |  |  |
+| Pokémon Alchemist | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

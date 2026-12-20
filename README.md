@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 86 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 90 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 23 Games  
+9.x - 27 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -54,11 +54,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Armonía |  |  |  |  |  |  |  |  |  |
-| Pokémon Ashen Frost |  |  |  |  |  |  |  |  |  |
-| Pokémon Axón |  |  |  |  |  |  |  |  |  |
-| Pokémon Azurite Battle Simulator |  |  |  |  |  |  |  |  |  |
-| Pokémon Burning Scales |  |  |  |  |  |  |  |  |  |
+| Pokémon Armonía | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Ashen Frost<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Axón | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Azurite Battle Simulator<sup>2</sup> | 9.0 | 9.0 | 9.0 | N/A | N/A | N/A | 9.0 | 9.0 | 9.0 |
+| Pokémon Burning Scales |  |  | 9.0 |  |  | 9.0 | 9.0 |  |  |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Castaway |  |  |  |  |  |  |  |  |  |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 99 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 103 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 36 Games  
+9.x - 40 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -79,17 +79,17 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Fable** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Firelect | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
-| Pokémon Flux |  | 9.0 | 9.0 |  |  | 9.0 | 9.0 |  |  |
+| Pokémon Flux |  |  |  |  |  |  |  |  |  |
 | **Pokémon Forecast** | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Godra Remastered |  |  |  |  |  |  |  |  |  |
+| Pokémon Godra Remastered | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Gratia |  |  |  |  |  |  |  |  |  |
 | Pokémon GS Vitro | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Halcyon |  |  |  |  |  |  |  |  |  |
-| Pokémon Heads & Tails |  |  |  |  |  |  |  |  |  |
+| Pokémon Halcyon | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| Pokémon Heads & Tails | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Hero Legacy | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Hydro Bliss** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Iberia |  |  |  |  |  |  |  |  |  |
+| Pokémon Iberia | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Infinite Fusion | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Infinite Fusion 2: Hoenn | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Infinity** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |

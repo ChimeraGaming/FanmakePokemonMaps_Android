@@ -28,9 +28,9 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 ---
 
 <details open>
-<summary><h2>Games - 103 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 106 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 40 Games  
+9.x - 43 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -95,11 +95,11 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | **Pokémon Infinity** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Insurgence | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Island |  |  |  |  |  |  |  |  |  |
-| Pokémon Journey |  |  |  |  |  |  |  |  |  |
+| Pokémon Journey<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Keishou** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon Kronos** | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Luminous Land |  |  |  |  |  |  |  |  |  |
-| Pokémon Magnetic |  |  |  |  |  |  |  |  |  |
+| Pokémon Magnetic<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Mega Adventure |  |  |  |  |  |  |  |  |  |
 | Pokémon: MewYou! |  |  |  |  |  |  |  |  |  |
 | **Pokémon Mineral** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -109,7 +109,7 @@ The interface supports dual-screen handhelds such as the AYN Thor and compatible
 | Pokémon Ópalo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Origins (Elenos) |  |  |  |  |  |  |  |  |  |
 | **Pokémon Orre** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Pokémon Outbounds |  |  |  |  |  |  |  |  |  |
+| Pokémon Outbounds<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Paradise's Illusion**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Parallax |  |  |  |  |  |  |  |  |  |
 | Pokémon Perseida |  |  |  |  |  |  |  |  |  |

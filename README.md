@@ -22,11 +22,24 @@ Fanmake Pokémon Maps is an Android live-map and battle companion for Pokémon f
 
 The interface supports single and dual-screen handhelds such as the AYN Thor and compatible Android phones, tablets, and handhelds.
 
+<details>
+<summary><h2>Recent Changelog Screenshots</h2></summary>
 
 <p align="center">
   <img width="49%" alt="Game Library" src="https://github.com/user-attachments/assets/74fca536-25cf-42a2-83f1-897757bba42d" />
   <img width="49%" alt="Live Map" src="https://github.com/user-attachments/assets/c6c39a47-ea02-448a-b556-e25627275bc1" />
 </p>
+
+<p align="center">
+  <img width="100%" alt="Screenshot" src="https://github.com/user-attachments/assets/ca26f539-9528-44b3-a82e-eaf0deedfb3d" />
+</p>
+
+<p align="center">
+  <img width="49%" alt="Image 1" src="https://github.com/user-attachments/assets/0e718dbd-50f6-44a1-8ddc-4a330032115f" />
+  <img width="49%" alt="Image 2" src="https://github.com/user-attachments/assets/467d9c47-e5b7-40de-9d32-aabb89f70320" />
+</p>
+
+</details>
 
 ### v10.0: Loot Lens (February? Maybe sooner if ruby works with me)
 

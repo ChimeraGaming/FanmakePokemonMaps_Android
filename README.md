@@ -14,16 +14,31 @@
 ![Android](https://img.shields.io/badge/Android-compatible-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 [![Star this repository](https://img.shields.io/github/stars/ChimeraGaming/FanmakePokemonMaps_Android?style=for-the-badge&logo=github&label=STAR%20THIS%20REPOSITORY&color=f5c542)](https://github.com/ChimeraGaming/FanmakePokemonMaps_Android)
 
+[Download the Latest Version](https://github.com/ChimeraGaming/FanmakePokemonMaps_Android/releases/latest) | [View All Releases](https://github.com/ChimeraGaming/FanmakePokemonMaps_Android/releases)
+
+---
+
 Fanmake Pokémon Maps is an Android live-map and battle companion for Pokémon fan games. It follows your position, switches maps as you move between areas, and can display the opposing Pokémon's Pokédex information during battles.
 
-The interface supports dual-screen handhelds such as the AYN Thor and compatible Android phones, tablets, and handhelds.
+The interface supports single and dual-screen handhelds such as the AYN Thor and compatible Android phones, tablets, and handhelds.
 
-## v9.0: New Horizons
 
 <p align="center">
   <img width="49%" alt="Game Library" src="https://github.com/user-attachments/assets/74fca536-25cf-42a2-83f1-897757bba42d" />
   <img width="49%" alt="Live Map" src="https://github.com/user-attachments/assets/c6c39a47-ea02-448a-b556-e25627275bc1" />
 </p>
+
+### v10.0: Loot Lens (February? Maybe sooner if ruby works with me)
+
+Know what you're picking up before you pick it up.
+Loot Lens identifies uncollected items directly on the live map, allowing players to see what an item is before collecting it.
+
+# v9.0: New Horizons
+
+
+100+ supported Pokémon fangames, with a goal of reaching 125 for v9.0!
+As you can see from previous releases, game support has steadily grown with each major update. Now that I have all my development tools in place, I can knock out games faster than ever!
+**Tentative Release:** Early January 2027.
 
 ---
 

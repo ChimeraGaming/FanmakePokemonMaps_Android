@@ -56,9 +56,9 @@ As you can see from previous releases, game support has steadily grown with each
 ---
 
 <details open>
-<summary><h2>Games - 106 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 110 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 43 Games  
+9.x - 47 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -88,8 +88,8 @@ As you can see from previous releases, game support has steadily grown with each
 | Poké Jam |  |  |  |  |  |  |  |  |  |
 | Poké Merge |  |  |  |  |  |  |  |  |  |
 | PokéBonk |  |  |  |  |  |  |  |  |  |
-| PokéClicker |  |  |  |  |  |  |  |  |  |
-| PokéIncremental |  |  |  |  |  |  |  |  |  |
+| PokéClicker v0.10.26<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| PokéIncremental v1.1.5<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | **Pokémon: A Star in the Desert**<sup>1,2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | Pokémon Adventure |  |  |  |  |  |  |  |  |  |
 | Pokémon Aether and Chaos | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
@@ -147,7 +147,7 @@ As you can see from previous releases, game support has steadily grown with each
 | Pokémon Fight |  |  |  |  |  |  |  |  |  |
 | Pokémon Fire Ash | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Firelect | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
-| Pokémon Flux |  |  |  |  |  |  |  |  |  |
+| Pokémon Flux | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Forecast** | ✓ | ✓ | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Fuso's Meteor |  |  |  |  |  |  |  |  |  |
 | Pokémon Gadir Deluxe | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -194,7 +194,7 @@ As you can see from previous releases, game support has steadily grown with each
 | Pokémon Outbounds<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Paradise's Illusion**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Parallax |  |  |  |  |  |  |  |  |  |
-| Pokémon Perseida |  |  |  |  |  |  |  |  |  |
+| Pokémon Perseida | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |  |
 | Pokémon Phoenix Rising |  |  |  |  |  |  |  |  |  |
 | Pokémon Photon |  |  |  |  |  |  |  |  |  |
 | Pokémon Placebo |  |  |  |  |  |  |  |  |  |
@@ -270,7 +270,7 @@ As you can see from previous releases, game support has steadily grown with each
 | Web Mystery Dungeon |  |  |  |  |  |  |  |  |  |
 | Xenoverse: Ordem Et Chaos |  |  |  |  |  |  |  |  |  |
 
-<sup>1</sup> Pokémon Sacred Phoenix, Kyogre's Day Out, Pokémon: A Star in the Desert, Lethalmon and PokéPath TD launch through Fanmake's built-in player.
+<sup>1</sup> Launches through Fanmake's built-in player.
 
 <sup>2</sup> Unique gameplay
 

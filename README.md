@@ -355,18 +355,6 @@ Detection follows the game's current encounter and progress data.
 
 ---
 
-### Dedicated Companions
-
-Game-specific companions use each game's artwork and layout. PokAidle, PokéClicker, PokéIncremental, PokéMerge Puzzle, PokéMerge Roguelike, Pokémon Azurite Battle Simulator and PokéPath TD provide controls and details suited to their gameplay. PokéMerge TD uses an imported profile alongside browser play.
-
-Tower of Ashes adds Run and Relics pages alongside its live map, showing expedition progress, Gold, Ash Fragments and owned relics with their native descriptions.
-
-This Gym of Mine adds a Gym page alongside its live map, showing reputation, highest reputation, Gym Leader rank and training days.
-
-World Frontier adds Progress and Records pages alongside its live map, showing Battle Points, facility runs, Battle Temple objectives and facility streaks.
-
----
-
 ### JoiPlay
 
 Launch supported games through JoiPlay with game-specific controller presets. Set your default player in Settings, or override it under **Additional Options > Game Player** for an individual game.
@@ -408,6 +396,58 @@ Fanmake remembers your selected player for each game.
 - Rejuvenation offers separate **JoiPlay Download** and **Kirin Download** options.
 
 [Kirin Save Documentation](https://www.playkirin.com/en/articles/kirin-0-4-0-news.html#save-files)
+
+</details>
+
+<details>
+<summary><strong>Dedicated Companions</strong></summary>
+
+Screenshots captured while running on the Thor.
+
+<details>
+<summary><strong>PokAidle</strong></summary>
+
+A live companion with Team, Bag, Map, Dex, Activities and Events pages.
+
+<img width="100%" alt="PokAidle companion running on the Thor" src="docs/companions/pokaidle.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéMerge Puzzle</strong></summary>
+
+Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state.
+
+<img width="100%" alt="PokéMerge Puzzle companion running on the Thor" src="docs/companions/pokemerge-puzzle.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon Tower of Ashes</strong></summary>
+
+Run and Relics pages supplement the existing map with ascent, expedition day, discovered rooms, Gold, Ash Fragments and owned relic descriptions.
+
+<img width="100%" alt="Pokémon Tower of Ashes companion running on the Thor" src="docs/companions/tower-of-ashes.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon This Gym of Mine</strong></summary>
+
+A Gym page supplements the map with Reputation, highest Reputation, Gym Leader Rank, days as Gym Leader and trainer training days.
+
+<img width="100%" alt="Pokémon This Gym of Mine companion running on the Thor" src="docs/companions/this-gym-of-mine.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon World Frontier</strong></summary>
+
+Progress and Records pages supplement the map with BP, facility challenge progress, saved streak records and Temple exploration counters.
+
+<img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="docs/companions/world-frontier.png" />
+
+</details>
 
 </details>
 

@@ -402,14 +402,21 @@ Fanmake remembers your selected player for each game.
 <details>
 <summary><strong>Dedicated Companions</strong></summary>
 
-Screenshots captured while running on the Thor.
-
 <details>
 <summary><strong>PokAidle</strong></summary>
 
 A live companion with Team, Bag, Map, Dex, Activities and Events pages.
 
-<img width="100%" alt="PokAidle companion running on the Thor" src="docs/companions/pokaidle.png" />
+<img width="100%" alt="PokAidle companion running on the Thor" src="Images/pokaidle.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéClicker</strong></summary>
+
+Explore, Pokemon, Hatchery, Farm, Tasks and More pages bring the live game state and supported controls to the companion screen.
+
+<img width="100%" alt="PokéClicker companion running on the Thor" src="Images/pokeclicker.png" />
 
 </details>
 
@@ -418,7 +425,34 @@ A live companion with Team, Bag, Map, Dex, Activities and Events pages.
 
 Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state.
 
-<img width="100%" alt="PokéMerge Puzzle companion running on the Thor" src="docs/companions/pokemerge-puzzle.png" />
+<img width="100%" alt="PokéMerge Puzzle companion running on the Thor" src="Images/pokemerge-puzzle.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéMerge Roguelike</strong></summary>
+
+Team, Route, Synergies, Items, Details and Menu pages organize the live run around the game's dark pixel interface, native fonts and blue-and-gold accents.
+
+<img width="100%" alt="PokéMerge Roguelike companion running on the Thor" src="Images/pokemerge-roguelike.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéMerge TD</strong></summary>
+
+An imported-profile companion with Your team, Decks, Collection, Merge, Regions and Reference pages. Reimport your saved profile to refresh changes after browser play.
+
+<img width="100%" alt="PokéMerge TD companion running on the Thor" src="Images/pokemerge-td.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéPath TD</strong></summary>
+
+Party, Wave, Dex, Items and Damage pages accompany the live game, alongside an offline Wiki with screenshots and secret-location reference.
+
+<img width="100%" alt="PokéPath TD companion running on the Thor" src="Images/pokepath-td.png" />
 
 </details>
 
@@ -427,7 +461,7 @@ Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state
 
 Run and Relics pages supplement the existing map with ascent, expedition day, discovered rooms, Gold, Ash Fragments and owned relic descriptions.
 
-<img width="100%" alt="Pokémon Tower of Ashes companion running on the Thor" src="docs/companions/tower-of-ashes.png" />
+<img width="100%" alt="Pokémon Tower of Ashes companion running on the Thor" src="Images/tower-of-ashes.png" />
 
 </details>
 
@@ -436,7 +470,7 @@ Run and Relics pages supplement the existing map with ascent, expedition day, di
 
 A Gym page supplements the map with Reputation, highest Reputation, Gym Leader Rank, days as Gym Leader and trainer training days.
 
-<img width="100%" alt="Pokémon This Gym of Mine companion running on the Thor" src="docs/companions/this-gym-of-mine.png" />
+<img width="100%" alt="Pokémon This Gym of Mine companion running on the Thor" src="Images/this-gym-of-mine.png" />
 
 </details>
 
@@ -445,7 +479,7 @@ A Gym page supplements the map with Reputation, highest Reputation, Gym Leader R
 
 Progress and Records pages supplement the map with BP, facility challenge progress, saved streak records and Temple exploration counters.
 
-<img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="docs/companions/world-frontier.png" />
+<img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="Images/world-frontier.png" />
 
 </details>
 

@@ -56,9 +56,9 @@ As you can see from previous releases, game support has steadily grown with each
 ---
 
 <details open>
-<summary><h2>Games - 110 Supported | v9.0: New Horizons</h2></summary>
+<summary><h2>Games - 128 Supported | v9.0: New Horizons</h2></summary>
 
-9.x - 47 Games  
+9.x - 65 Games  
 8.x - 63 Games  
 7.x - 26 Games  
 6.x - 16 Games
@@ -69,59 +69,61 @@ As you can see from previous releases, game support has steadily grown with each
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **A Farfetch'd Story**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **A Farfetch'd Story 2**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Abyssal Shroud |  |  |  |  |  |  |  |  |  |
+| Abyssal Shroud<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
 | **Aipom's Great Pirate Adventure**<sup>2</sup> | ✓ | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | **Capsule Quest**<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Delicia's Delicious Dreamland<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Deluxe Worlds |  |  |  |  |  |  |  |  |  |
 | Fan Dungeon: A Day in the Life of Team Tomorrow! |  |  |  |  |  |  |  |  |  |
-| Final Fantasymon |  |  |  |  |  |  |  |  |  |
+| Final Fantasymon | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | Partial | 9.0 | 9.0 |
 | Karpe Diem: Pokémon Fishing Contest |  |  |  |  |  |  |  |  |  |
 | **Kyogre's Day Out**<sup>1,2</sup> | N/A | N/A | N/A | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
 | **Lethalmon**<sup>1</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | N/A | N/A |
 | **Littleroot Researchers** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
-| Miragea's Traveler |  |  |  |  |  |  |  |  |  |
+| Miragea's Traveler | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Picodex |  |  |  |  |  |  |  |  |  |
-| PKMN Jam Festival |  |  |  |  |  |  |  |  |  |
-| PokAidle |  |  |  |  |  |  |  |  |  |
+| PKMN Jam Festival | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
+| PokAidle v6.11.0<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | Poke Derby |  |  |  |  |  |  |  |  |  |
 | Poké Jam |  |  |  |  |  |  |  |  |  |
-| Poké Merge |  |  |  |  |  |  |  |  |  |
 | PokéBonk |  |  |  |  |  |  |  |  |  |
 | PokéClicker v0.10.26<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | PokéIncremental v1.1.5<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| PokéMerge Puzzle<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| PokéMerge Roguelike v0.11.1<sup>1,2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| PokéMerge TD<sup>2</sup> | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | **Pokémon: A Star in the Desert**<sup>1,2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | N/A | N/A | N/A |
-| Pokémon Adventure |  |  |  |  |  |  |  |  |  |
+| Pokémon Adventure | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | Partial | 9.0 | 9.0 |
 | Pokémon Aether and Chaos | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Africanvs | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Alchemist | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Alden |  |  |  |  |  |  |  |  |  |
-| Pokémon Ancient Platinum |  |  |  |  |  |  |  |  |  |
+| Pokémon Ancient Platinum | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon and the Last Wish** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | **Pokémon and the Last Wish: Part II** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Añil/Indigo | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Armonía | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Ashen Frost<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
-| Pokémon Awakening |  |  |  |  |  |  |  |  |  |
+| Pokémon Awakening | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | Partial | 9.0 | 9.0 |
 | Pokémon Axón | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Azurite Battle Simulator<sup>2</sup> | 9.0 | 9.0 | 9.0 | N/A | N/A | N/A | 9.0 | 9.0 | 9.0 |
-| Pokémon Banished Platinum |  |  |  |  |  |  |  |  |  |
+| Pokémon Banished Platinum | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
 | Pokémon Blaze Online |  |  |  |  |  |  |  |  |  |
-| Pokémon Blazing Hope |  |  |  |  |  |  |  |  |  |
+| Pokémon Blazing Hope | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | Partial | 9.0 | 9.0 |
 | Pokémon Blooming Beast |  |  |  |  |  |  |  |  |  |
-| Pokémon Breakout |  |  |  |  |  |  |  |  |  |
+| Pokémon Breakout<sup>2</sup> | 9.0 | N/A | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Burning Scales | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Bushido** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Castaway | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon: Chaos in Vesita** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Chaos Origins |  |  |  |  |  |  |  |  |  |
 | Pokémon Citrus Orange |  |  |  |  |  |  |  |  |  |
-| Pokémon Comet |  |  |  |  |  |  |  |  |  |
-| Pokémon Compact |  |  |  |  |  |  |  |  |  |
+| Pokémon Comet | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
+| Pokémon Compact | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Conquer the Gauntlet<sup>2</sup> | ✓ | N/A | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
 | Pokémon Consonancia / Consonance | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
-| Pokémon Conviction |  |  |  |  |  |  |  |  |  |
-| Pokémon Copper |  |  |  |  |  |  |  |  |  |
+| Pokémon Conviction | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | N/A | 9.0 | 9.0 |
+| Pokémon Copper | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | Partial | 9.0 | 9.0 |
 | Pokémon Crimson & Cobalt |  |  |  |  |  |  |  |  |  |
 | Pokémon Cryptids |  |  |  |  |  |  |  |  |  |
 | **Pokémon Dark Horizon** | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | 8.2 | ✓ | ✓ |
@@ -194,7 +196,7 @@ As you can see from previous releases, game support has steadily grown with each
 | Pokémon Outbounds<sup>2</sup> | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | **Pokémon Paradise's Illusion**<sup>2</sup> | ✓ | ✓ | ✓ | 8.1 | 8.1 | 8.2 | N/A | ✓ | ✓ |
 | Pokémon Parallax |  |  |  |  |  |  |  |  |  |
-| Pokémon Perseida | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |  |
+| Pokémon Perseida | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 |
 | Pokémon Phoenix Rising |  |  |  |  |  |  |  |  |  |
 | Pokémon Photon |  |  |  |  |  |  |  |  |  |
 | Pokémon Placebo |  |  |  |  |  |  |  |  |  |
@@ -350,6 +352,14 @@ Toggle this per game under **Tap Menu > Live Map Details > Show In-Game**.
 Shows how many connected maps away a nearby legendary encounter is, counting down as you approach. Set the detection range from **1 to 15 maps**.
 
 Detection follows the game's current encounter and progress data.
+
+---
+
+### Dedicated Companions
+
+Game-specific companions use each game's artwork and layout. PokAidle, PokéClicker, PokéIncremental, PokéMerge Puzzle, PokéMerge Roguelike, Pokémon Azurite Battle Simulator and PokéPath TD provide controls and details suited to their gameplay. PokéMerge TD uses an imported profile alongside browser play.
+
+Tower of Ashes adds Run and Relics pages alongside its live map, showing expedition progress, Gold, Ash Fragments and owned relics with their native descriptions.
 
 ---
 

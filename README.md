@@ -361,6 +361,10 @@ Game-specific companions use each game's artwork and layout. PokAidle, PokéClic
 
 Tower of Ashes adds Run and Relics pages alongside its live map, showing expedition progress, Gold, Ash Fragments and owned relics with their native descriptions.
 
+This Gym of Mine adds a Gym page alongside its live map, showing reputation, highest reputation, Gym Leader rank and training days.
+
+World Frontier adds Progress and Records pages alongside its live map, showing Battle Points, facility runs, Battle Temple objectives and facility streaks.
+
 ---
 
 ### JoiPlay

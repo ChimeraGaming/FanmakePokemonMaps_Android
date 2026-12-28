@@ -407,7 +407,7 @@ Fanmake remembers your selected player for each game.
 
 A live companion with Team, Bag, Map, Dex, Activities and Events pages.
 
-<img width="100%" alt="PokAidle companion running on the Thor" src="Images/pokaidle.png" />
+<img width="100%" alt="PokAidle companion running on the Thor" src="Images/PokAidle/bag.png" />
 
 </details>
 
@@ -416,7 +416,7 @@ A live companion with Team, Bag, Map, Dex, Activities and Events pages.
 
 Explore, Pokemon, Hatchery, Farm, Tasks and More pages bring the live game state and supported controls to the companion screen.
 
-<img width="100%" alt="PokéClicker companion running on the Thor" src="Images/pokeclicker.png" />
+<img width="100%" alt="PokéClicker companion running on the Thor" src="Images/PokéClicker/explore.png" />
 
 </details>
 
@@ -425,7 +425,7 @@ Explore, Pokemon, Hatchery, Farm, Tasks and More pages bring the live game state
 
 Run, Areas, Pokemon, Shop, Bag and Prestige pages show live combat, growth and progression with supported game controls.
 
-<img width="100%" alt="PokéIncremental companion running on the Thor" src="Images/pokeincremental.png" />
+<img width="100%" alt="PokéIncremental companion running on the Thor" src="Images/PokéIncremental/run.png" />
 
 </details>
 
@@ -434,7 +434,7 @@ Run, Areas, Pokemon, Shop, Bag and Prestige pages show live combat, growth and p
 
 Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state.
 
-<img width="100%" alt="PokéMerge Puzzle companion running on the Thor" src="Images/pokemerge-puzzle.png" />
+<img width="100%" alt="PokéMerge Puzzle companion running on the Thor" src="Images/PokéMerge Puzzle/board.png" />
 
 </details>
 
@@ -443,7 +443,7 @@ Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state
 
 Team, Route, Synergies, Items, Details and Menu pages organize the live run around the game's dark pixel interface, native fonts and blue-and-gold accents.
 
-<img width="100%" alt="PokéMerge Roguelike companion running on the Thor" src="Images/pokemerge-roguelike.png" />
+<img width="100%" alt="PokéMerge Roguelike companion running on the Thor" src="Images/PokéMerge Roguelike/team.png" />
 
 </details>
 
@@ -452,7 +452,7 @@ Team, Route, Synergies, Items, Details and Menu pages organize the live run arou
 
 An imported-profile companion with Your team, Decks, Collection, Merge, Regions and Reference pages. Reimport your saved profile to refresh changes after browser play.
 
-<img width="100%" alt="PokéMerge TD companion running on the Thor" src="Images/pokemerge-td.png" />
+<img width="100%" alt="PokéMerge TD companion running on the Thor" src="Images/PokéMerge TD/team.png" />
 
 </details>
 
@@ -461,7 +461,7 @@ An imported-profile companion with Your team, Decks, Collection, Merge, Regions 
 
 Party, Wave, Dex, Items and Damage pages accompany the live game, alongside an offline Wiki with screenshots and secret-location reference.
 
-<img width="100%" alt="PokéPath TD companion running on the Thor" src="Images/pokepath-td.png" />
+<img width="100%" alt="PokéPath TD companion running on the Thor" src="Images/PokéPath TD/party.png" />
 
 </details>
 
@@ -470,7 +470,7 @@ Party, Wave, Dex, Items and Damage pages accompany the live game, alongside an o
 
 Party, Round, Opponents and Menu pages show the simulator's Endless and Custom Battle state using native party panels, sprites and fonts.
 
-<img width="100%" alt="Pokémon Azurite Battle Simulator companion running on the Thor" src="Images/azurite-battle-simulator.png" />
+<img width="100%" alt="Pokémon Azurite Battle Simulator companion running on the Thor" src="Images/Pokémon Azurite Battle Simulator/native-menu.png" />
 
 </details>
 
@@ -479,7 +479,7 @@ Party, Round, Opponents and Menu pages show the simulator's Endless and Custom B
 
 Run and Relics pages supplement the existing map with ascent, expedition day, discovered rooms, Gold, Ash Fragments and owned relic descriptions.
 
-<img width="100%" alt="Pokémon Tower of Ashes companion running on the Thor" src="Images/tower-of-ashes.png" />
+<img width="100%" alt="Pokémon Tower of Ashes companion running on the Thor" src="Images/Pokémon Tower of Ashes/run.png" />
 
 </details>
 
@@ -488,7 +488,7 @@ Run and Relics pages supplement the existing map with ascent, expedition day, di
 
 A Gym page supplements the map with Reputation, highest Reputation, Gym Leader Rank, days as Gym Leader and trainer training days.
 
-<img width="100%" alt="Pokémon This Gym of Mine companion running on the Thor" src="Images/this-gym-of-mine.png" />
+<img width="100%" alt="Pokémon This Gym of Mine companion running on the Thor" src="Images/Pokémon This Gym of Mine/gym.png" />
 
 </details>
 
@@ -497,7 +497,7 @@ A Gym page supplements the map with Reputation, highest Reputation, Gym Leader R
 
 Progress and Records pages supplement the map with BP, facility challenge progress, saved streak records and Temple exploration counters.
 
-<img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="Images/world-frontier.png" />
+<img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="Images/Pokémon World Frontier/progress.png" />
 
 </details>
 
@@ -506,7 +506,7 @@ Progress and Records pages supplement the map with BP, facility challenge progre
 
 A native-themed Run page supplements the map with the generated area's room count and repeating event cycle, including native targets when available.
 
-<img width="100%" alt="Pokémon Reminiscencia companion running on the Thor" src="Images/reminiscencia.png" />
+<img width="100%" alt="Pokémon Reminiscencia companion running on the Thor" src="Images/Pokémon Reminiscencia/run.png" />
 
 </details>
 
@@ -515,7 +515,7 @@ A native-themed Run page supplements the map with the generated area's room coun
 
 A Trial page supplements the map with the current trial region, trial badge status, the native level cap and VictoryCoins.
 
-<img width="100%" alt="Pokémon Conquer the Gauntlet companion running on the Thor" src="Images/conquer-the-gauntlet.png" />
+<img width="100%" alt="Pokémon Conquer the Gauntlet companion running on the Thor" src="Images/Pokémon Conquer the Gauntlet/trial.png" />
 
 </details>
 
@@ -524,7 +524,7 @@ A Trial page supplements the map with the current trial region, trial badge stat
 
 A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 
-<img width="100%" alt="Pokémon Ashen Frost companion running on the Thor" src="Images/ashen-frost.png" />
+<img width="100%" alt="Pokémon Ashen Frost companion running on the Thor" src="Images/Pokémon Ashen Frost/cases.png" />
 
 </details>
 
@@ -533,9 +533,9 @@ A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 
 An Expedition page supplements the map with steps used and remaining, the native exploration count, hidden pickups remaining and Money.
 
-<img width="100%" alt="Lethalmon companion running on the Thor" src="Images/lethalmon.png" />
+<img width="100%" alt="Lethalmon companion running on the Thor" src="Images/Lethalmon/expedition.png" />
 
-<img width="100%" alt="Lethalmon planet travel on the Thor" src="Images/lethalmon-travel.png" />
+<img width="100%" alt="Lethalmon planet travel on the Thor" src="Images/Lethalmon/travel.png" />
 
 </details>
 
@@ -544,7 +544,7 @@ An Expedition page supplements the map with steps used and remaining, the native
 
 A searchable Recruit Catalogue covers 83 native units with crew and job traits, abilities and base stats.
 
-<img width="100%" alt="Pokémon Aipom companion running on the Thor" src="Images/aipom.png" />
+<img width="100%" alt="Pokémon Aipom companion running on the Thor" src="Images/Pokémon Aipom/recruit-details.png" />
 
 </details>
 

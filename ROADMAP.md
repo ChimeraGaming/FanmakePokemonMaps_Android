@@ -86,6 +86,13 @@
 - Expand the supported lineup past 100 games.
 
 <details>
+<summary><strong>v11.0 - Overworld Encounters (Planned)</strong></summary>
+
+- Add a toggle to replace random grass encounters with overworld Pokémon.
+
+</details>
+
+<details>
 <summary><strong>Future</strong></summary>
 
 - Expand compatibility with additional fangames.

@@ -466,6 +466,15 @@ Party, Wave, Dex, Items and Damage pages accompany the live game, alongside an o
 </details>
 
 <details>
+<summary><strong>Pokémon Azurite Battle Simulator</strong></summary>
+
+Party, Round, Opponents and Menu pages show the simulator's Endless and Custom Battle state using native party panels, sprites and fonts.
+
+<img width="100%" alt="Pokémon Azurite Battle Simulator companion running on the Thor" src="Images/azurite-battle-simulator.png" />
+
+</details>
+
+<details>
 <summary><strong>Pokémon Tower of Ashes</strong></summary>
 
 Run and Relics pages supplement the existing map with ascent, expedition day, discovered rooms, Gold, Ash Fragments and owned relic descriptions.
@@ -493,6 +502,33 @@ Progress and Records pages supplement the map with BP, facility challenge progre
 </details>
 
 <details>
+<summary><strong>Pokémon Reminiscencia</strong></summary>
+
+A native-themed Run page supplements the map with the generated area's room count and repeating event cycle, including native targets when available.
+
+<img width="100%" alt="Pokémon Reminiscencia companion running on the Thor" src="Images/reminiscencia.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon Conquer the Gauntlet</strong></summary>
+
+A Trial page supplements the map with the current trial region, trial badge status, the native level cap and VictoryCoins.
+
+<img width="100%" alt="Pokémon Conquer the Gauntlet companion running on the Thor" src="Images/conquer-the-gauntlet.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon Ashen Frost</strong></summary>
+
+A Casebook panel supplements the map with Cases, Evidence and Quests pages.
+
+<img width="100%" alt="Pokémon Ashen Frost companion running on the Thor" src="Images/ashen-frost.png" />
+
+</details>
+
+<details>
 <summary><strong>Lethalmon</strong></summary>
 
 An Expedition page supplements the map with steps used and remaining, the native exploration count, hidden pickups remaining and Money.
@@ -500,6 +536,15 @@ An Expedition page supplements the map with steps used and remaining, the native
 <img width="100%" alt="Lethalmon companion running on the Thor" src="Images/lethalmon.png" />
 
 <img width="100%" alt="Lethalmon planet travel on the Thor" src="Images/lethalmon-travel.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon Aipom</strong></summary>
+
+A searchable Recruit Catalogue covers 83 native units with crew and job traits, abilities and base stats.
+
+<img width="100%" alt="Pokémon Aipom companion running on the Thor" src="Images/aipom.png" />
 
 </details>
 

@@ -531,11 +531,9 @@ A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 <details>
 <summary><strong>Lethalmon</strong></summary>
 
-An Expedition page supplements the map with steps used and remaining, the native exploration count, hidden pickups remaining and Money.
+A read-only Expedition page shows native steps, explorations, hidden pickups and Money in the game's cyan interface.
 
 <img width="100%" alt="Lethalmon companion running on the Thor" src="Images/Lethalmon/expedition.png" />
-
-<img width="100%" alt="Lethalmon planet travel on the Thor" src="Images/Lethalmon/travel.png" />
 
 </details>
 
@@ -545,6 +543,33 @@ An Expedition page supplements the map with steps used and remaining, the native
 A searchable Recruit Catalogue covers 83 native units with crew and job traits, abilities and base stats.
 
 <img width="100%" alt="Pokémon Aipom companion running on the Thor" src="Images/Pokémon Aipom/recruit-details.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon Keishou</strong></summary>
+
+Craft and Raid pages show learned recipes, ingredient stock, raid supplies and current party HP in the game's workshop interface.
+
+<img width="100%" alt="Pokémon Keishou companion running on the Thor" src="Images/Pokémon Keishou/raid.png" />
+
+</details>
+
+<details>
+<summary><strong>PokéMortals</strong></summary>
+
+A Life and Trust page shows current party Life, Trust and HP with the game's native rules, cyan panels and pixel font.
+
+<img width="100%" alt="PokéMortals companion running on the Thor" src="Images/PokéMortals/life-and-trust.png" />
+
+</details>
+
+<details>
+<summary><strong>Pokémon: Salt & Shadow</strong></summary>
+
+Day and Team pages show remaining days, the next-rest preview and party HP and PP in the game's blue window interface.
+
+<img width="100%" alt="Pokémon: Salt & Shadow companion running on the Thor" src="Images/Pokémon- Salt & Shadow/day.png" />
 
 </details>
 

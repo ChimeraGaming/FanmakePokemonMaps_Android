@@ -421,6 +421,15 @@ Explore, Pokemon, Hatchery, Farm, Tasks and More pages bring the live game state
 </details>
 
 <details>
+<summary><strong>PokéIncremental</strong></summary>
+
+Run, Areas, Pokemon, Shop, Bag and Prestige pages show live combat, growth and progression with supported game controls.
+
+<img width="100%" alt="PokéIncremental companion running on the Thor" src="Images/pokeincremental.png" />
+
+</details>
+
+<details>
 <summary><strong>PokéMerge Puzzle</strong></summary>
 
 Board, Bag, Missions, Map, Chains and Options pages follow the live puzzle state.
@@ -480,6 +489,17 @@ A Gym page supplements the map with Reputation, highest Reputation, Gym Leader R
 Progress and Records pages supplement the map with BP, facility challenge progress, saved streak records and Temple exploration counters.
 
 <img width="100%" alt="Pokémon World Frontier companion running on the Thor" src="Images/world-frontier.png" />
+
+</details>
+
+<details>
+<summary><strong>Lethalmon</strong></summary>
+
+An Expedition page supplements the map with steps used and remaining, the native exploration count, hidden pickups remaining and Money.
+
+<img width="100%" alt="Lethalmon companion running on the Thor" src="Images/lethalmon.png" />
+
+<img width="100%" alt="Lethalmon planet travel on the Thor" src="Images/lethalmon-travel.png" />
 
 </details>
 

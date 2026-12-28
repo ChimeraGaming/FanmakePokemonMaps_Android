@@ -573,6 +573,15 @@ Day and Team pages show remaining days, the next-rest preview and party HP and P
 
 </details>
 
+<details>
+<summary><strong>Pokémon Unchosen</strong></summary>
+
+Party and Skills pages show current HP, PP, states and skill costs using the game's native window artwork, font and Pokémon sprites.
+
+<img width="100%" alt="Pokémon Unchosen companion running on the Thor" src="Images/Pokémon Unchosen/party.png" />
+
+</details>
+
 </details>
 
 <details>

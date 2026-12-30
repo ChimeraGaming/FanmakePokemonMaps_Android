@@ -542,7 +542,7 @@ A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 <details>
 <summary><strong>Lethalmon</strong></summary>
 
-A read-only Expedition page shows native steps, explorations, hidden pickups and Money in the game's cyan interface.
+Expedition shows native steps, explorations, hidden pickups and Money. The interactive extension adds live Party, Bag and Trainer Card pages, with move reordering and held-item transfers verified on the Thor.
 
 <img width="100%" alt="Lethalmon companion running on the Thor" src="Images/Lethalmon/expedition.png" />
 

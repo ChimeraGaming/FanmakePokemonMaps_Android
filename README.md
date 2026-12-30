@@ -403,6 +403,17 @@ Fanmake remembers your selected player for each game.
 <summary><strong>Dedicated Companions</strong></summary>
 
 <details>
+<summary><strong>Kyogre's Day Out</strong></summary>
+
+Map follows your current area, position, nearby actors and native hearts. World joins the full outdoor world with live data from your current area. Areas lets you browse separately, while Controls shows the game's firing and boost instructions.
+
+<img width="100%" alt="Kyogre's Day Out live World companion running on the Thor" src="Images/Kyogre's Day Out/world.png" />
+
+[Companion verification](docs/companions/kyogres-day-out.md)
+
+</details>
+
+<details>
 <summary><strong>PokAidle</strong></summary>
 
 A live companion with Team, Bag, Map, Dex, Activities and Events pages.

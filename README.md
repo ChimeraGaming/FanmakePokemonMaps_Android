@@ -326,7 +326,7 @@ Choose between regular and shiny Pokémon during supported starter selections an
 
 ### Widescreen Mode (v8.1)
 
-Fills the screen by drawing more of the game world without stretching. Toggle **Widescreen Mode** in hub Settings or a game's Tap Menu.
+Enabled by default. Fills the screen by drawing more of the game world without stretching. Toggle **Widescreen Mode** in hub Settings or a game's Tap Menu.
 
 ---
 
@@ -416,9 +416,9 @@ Map follows your current area, position, nearby actors and native hearts. World 
 <details>
 <summary><strong>PokAidle</strong></summary>
 
-A live companion with Team, Bag, Map, Dex, Activities and Events pages.
+Live Bag, Activities and Events pages accompany the idle game's progression.
 
-<img width="100%" alt="PokAidle companion running on the Thor" src="Images/PokAidle/bag.png" />
+<img width="100%" alt="PokAidle Bag companion running on the Thor" src="Images/PokAidle/bag.png" />
 
 </details>
 
@@ -542,9 +542,9 @@ A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 <details>
 <summary><strong>Lethalmon</strong></summary>
 
-Expedition shows native steps, explorations, hidden pickups and Money. The interactive extension adds live Party, Bag and Trainer Card pages, with move reordering and held-item transfers verified on the Thor.
+Expedition follows your current dungeon, steps used and remaining, explorations, hidden pickups and Money.
 
-<img width="100%" alt="Lethalmon companion running on the Thor" src="Images/Lethalmon/expedition.png" />
+<img width="100%" alt="Lethalmon Expedition progress running on the Thor" src="Images/Lethalmon/expedition.png" />
 
 [Companion verification](docs/companions/lethalmon.md)
 
@@ -589,9 +589,9 @@ Day and Team pages show remaining days, the next-rest preview and party HP and P
 <details>
 <summary><strong>Pokémon Unchosen</strong></summary>
 
-Party and Skills pages show current HP, PP, states and skill costs using the game's native window artwork, font and Pokémon sprites.
+Party shows live HP, PP and tactical traits. Skills shows native skill costs and states using the game's window artwork and font.
 
-<img width="100%" alt="Pokémon Unchosen companion running on the Thor" src="Images/Pokémon Unchosen/party.png" />
+<img width="100%" alt="Pokémon Unchosen Party companion running on the Thor" src="Images/Pokémon Unchosen/party.png" />
 
 </details>
 

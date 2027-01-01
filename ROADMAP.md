@@ -86,6 +86,13 @@
 - Expand the supported lineup past 100 games.
 
 <details>
+<summary><strong>v10.0 - Loot Lens (Planned)</strong></summary>
+
+- Identify uncollected items on the live map before they are picked up.
+
+</details>
+
+<details>
 <summary><strong>v11.0 - Overworld Encounters (Planned)</strong></summary>
 
 - Add a toggle to replace random grass encounters with overworld Pokémon.

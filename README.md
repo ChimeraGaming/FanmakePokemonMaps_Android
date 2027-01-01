@@ -409,8 +409,6 @@ Map follows your current area, position, nearby actors and native hearts. World 
 
 <img width="100%" alt="Kyogre's Day Out live World companion running on the Thor" src="Images/Kyogre's Day Out/world.png" />
 
-[Companion verification](docs/companions/kyogres-day-out.md)
-
 </details>
 
 <details>
@@ -545,8 +543,6 @@ A Casebook panel supplements the map with Cases, Evidence and Quests pages.
 Expedition follows your current dungeon, steps used and remaining, explorations, hidden pickups and Money.
 
 <img width="100%" alt="Lethalmon Expedition progress running on the Thor" src="Images/Lethalmon/expedition.png" />
-
-[Companion verification](docs/companions/lethalmon.md)
 
 </details>
 
@@ -708,7 +704,14 @@ Want to support continued development?
 
 ### Privacy
 
-Game folders and settings stay on your device. They are not uploaded. Internet access is used only for update checks and links that you choose to open.
+Game folders and settings stay on your device. They are not uploaded.
+
+Internet access is used for:
+
+- App update checks and app updates
+- Map packs, downloaded from this GitHub repository when you install or repair a map
+- Game downloads and links that you choose to open
+- Browser games, which load from their own websites
 
 ### Disclaimer
 
